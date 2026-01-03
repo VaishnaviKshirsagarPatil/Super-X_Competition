@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "244692635875",
+    "project_id": "mahafort-4b999",
+    "storage_bucket": "mahafort-4b999.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244692635875:android:5d3ae38ab02052558ef5d6",
+        "android_client_info": {
+          "package_name": "com.example.mahafort"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC3dBPEeuNKgR5L6Gk-FQFhaVngTu4laA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
